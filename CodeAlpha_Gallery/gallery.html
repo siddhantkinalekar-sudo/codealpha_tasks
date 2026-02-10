@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <header>
+        <h1>Image Gallery</h1>
+        
+    </header>
+
+    <main>
+        <!-- Filter Buttons -->
+        <section class="filter-section">
+            <h2>Filter by Category</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="people">People</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+            </div>
+        </section>
+
+        <!-- Image Gallery Grid -->
+        <section class="gallery-section">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://picsum.photos/seed/nature1/400/300.jpg" alt="Nature Scene 1">
+                    <div class="overlay">
+                        <h3>Nature Scene 1</h3>
+                        <p>Beautiful landscape</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="architecture">
+                    <img src="https://picsum.photos/seed/arch1/400/300.jpg" alt="Architecture 1">
+                    <div class="overlay">
+                        <h3>Modern Architecture</h3>
+                        <p>Contemporary building design</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="people">
+                    <img src="https://picsum.photos/seed/people1/400/300.jpg" alt="People 1">
+                    <div class="overlay">
+                        <h3>Portrait</h3>
+                        <p>Professional photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="technology">
+                    <img src="https://picsum.photos/seed/tech1/400/300.jpg" alt="Technology 1">
+                    <div class="overlay">
+                        <h3>Tech Innovation</h3>
+                        <p>Cutting-edge technology</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://picsum.photos/seed/nature2/400/300.jpg" alt="Nature Scene 2">
+                    <div class="overlay">
+                        <h3>Mountain View</h3>
+                        <p>Spectacular mountain scenery</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="architecture">
+                    <img src="https://picsum.photos/seed/arch2/400/300.jpg" alt="Architecture 2">
+                    <div class="overlay">
+                        <h3>Historic Building</h3>
+                        <p>Classic architecture</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="people">
+                    <img src="https://picsum.photos/seed/people2/400/300.jpg" alt="People 2">
+                    <div class="overlay">
+                        <h3>Group Photo</h3>
+                        <p>Team collaboration</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="technology">
+                    <img src="https://picsum.photos/seed/tech2/400/300.jpg" alt="Technology 2">
+                    <div class="overlay">
+                        <h3>Digital Innovation</h3>
+                        <p>Modern tech solutions</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://picsum.photos/seed/nature3/400/300.jpg" alt="Nature Scene 3">
+                    <div class="overlay">
+                        <h3>Ocean View</h3>
+                        <p>Coastal beauty</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="architecture">
+                    <img src="https://picsum.photos/seed/arch3/400/300.jpg" alt="Architecture 3">
+                    <div class="overlay">
+                        <h3>Urban Design</h3>
+                        <p>City architecture</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="people">
+                    <img src="https://picsum.photos/seed/people3/400/300.jpg" alt="People 3">
+                    <div class="overlay">
+                        <h3>Candid Moment</h3>
+                        <p>Natural expression</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="technology">
+                    <img src="https://picsum.photos/seed/tech3/400/300.jpg" alt="Technology 3">
+                    <div class="overlay">
+                        <h3>Future Tech</h3>
+                        <p>Innovation showcase</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+            <button class="nav-btn prev-btn" id="prev-btn">‹</button>
+            <button class="nav-btn next-btn" id="next-btn">›</button>
+        </div>
+    </div>
+
+    <script src="gallery.js"></script>
+</body>
+</html>

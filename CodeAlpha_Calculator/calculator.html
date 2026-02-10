@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator-container">
+        
+
+        <main>
+            <div class="calculator">
+                <div class="calculator-display">
+                    <div class="previous-operand" id="previous-operand"></div>
+                    <div class="current-operand" id="current-operand">0</div>
+                </div>
+
+                <div class="calculator-buttons">
+                    <!-- Row 1 -->
+                    <button class="btn span-two" data-action="clear">AC</button>
+                    <button class="btn" data-action="delete">DEL</button>
+                    <button class="btn operator" data-action="divide">÷</button>
+
+                    <!-- Row 2 -->
+                    <button class="btn number" data-number="7">7</button>
+                    <button class="btn number" data-number="8">8</button>
+                    <button class="btn number" data-number="9">9</button>
+                    <button class="btn operator" data-action="multiply">×</button>
+
+                    <!-- Row 3 -->
+                    <button class="btn number" data-number="4">4</button>
+                    <button class="btn number" data-number="5">5</button>
+                    <button class="btn number" data-number="6">6</button>
+                    <button class="btn operator" data-action="subtract">−</button>
+
+                    <!-- Row 4 -->
+                    <button class="btn number" data-number="1">1</button>
+                    <button class="btn number" data-number="2">2</button>
+                    <button class="btn number" data-number="3">3</button>
+                    <button class="btn operator" data-action="add">+</button>
+
+                    <!-- Row 5 -->
+                    <button class="btn number" data-number="0">0</button>
+                    <button class="btn" data-action="decimal">.</button>
+                    <button class="btn operator equals" data-action="equals">=</button>
+                </div>
+
+                <!-- Scientific Functions (Optional) -->
+                <div class="scientific-functions">
+                    <button class="btn scientific" data-action="sqrt">√</button>
+                    <button class="btn scientific" data-action="square">x²</button>
+                    <button class="btn scientific" data-action="reciprocal">1/x</button>
+                    <button class="btn scientific" data-action="percent">%</button>
+                    <button class="btn scientific" data-action="negate">+/-</button>
+                </div>
+            </div>
+
+            <!-- Keyboard Shortcuts Info -->
+            <div class="keyboard-info">
+                <h3>Keyboard Shortcuts</h3>
+                <div class="shortcuts-grid">
+                    <div class="shortcut">
+                        <kbd>0-9</kbd>
+                        <span>Numbers</span>
+                    </div>
+                    <div class="shortcut">
+                        <kbd>+</kbd><kbd>-</kbd><kbd>*</kbd><kbd>/</kbd>
+                        <span>Operations</span>
+                    </div>
+                    <div class="shortcut">
+                        <kbd>Enter</kbd>
+                        <span>Equals</span>
+                    </div>
+                    <div class="shortcut">
+                        <kbd>Escape</kbd>
+                        <span>Clear</span>
+                    </div>
+                    <div class="shortcut">
+                        <kbd>Backspace</kbd>
+                        <span>Delete</span>
+                    </div>
+                    <div class="shortcut">
+                        <kbd>.</kbd>
+                        <span>Decimal</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
